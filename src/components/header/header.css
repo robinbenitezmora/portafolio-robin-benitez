@@ -26,6 +26,7 @@ header {
 .resume {
   display: flex;
   justify-content: center;
+  align-items: center;
   gap: 1.2rem;
   margin-top: 1.8rem;
 }

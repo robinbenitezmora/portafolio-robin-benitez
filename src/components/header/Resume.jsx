@@ -5,7 +5,7 @@ const Resume = () => {
   return (
     <div className='resume'>
       <a href={CV} download='HV-Robin-Benitez-Mora.pdf' className='btn'>Descargar hoja de vida</a>
-      <a href="#contact" className='btn-primary-class'>Hablemos</a>
+      <a href="#contact" className='btn btn-outline'>Hablemos</a>
     </div>
   )
 }

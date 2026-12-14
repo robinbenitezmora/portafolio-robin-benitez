@@ -116,6 +116,17 @@ a:hover {
   color: var(--color-primary);
 }
 
+.btn-outline {
+  background: transparent;
+  color: var(--color-primary);
+}
+
+.btn-outline:hover {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white);
+}
+
 img {
   display: block;
   max-width: 100%;
