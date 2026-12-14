@@ -1,5 +1,6 @@
 header {
-  height: 100vh;
+  min-height: 100vh;
+  padding-bottom: 3rem;
   padding-top: 4rem; /* 4 */
   overflow: hidden;
 }
@@ -49,15 +50,17 @@ header {
 }
 
 .me {
-  display: flex;
+  display: block;
   justify-content: center;
   align-items: center;
-  width: 40%;
-  height: 67%;
-  margin-top: 2.5rem;
+  width: 26rem;
+  max-width: 90%;
+  height: 30rem;
+  margin: 2.5rem auto 0;
+  object-fit: cover;
+  object-position: center top;
   background: linear-gradient(var(--color-primary), transparent);
-  position: absolute;
-  left: calc(50% - 13rem);
+  position: relative;
   border-radius: 10rem 10rem 0 0;
   overflow: hidden;
   padding: 0.5rem;
@@ -76,10 +79,9 @@ header {
 @media screen and (max-width: 1024px) {
   .me {
     justify-items: center;
-    width: auto;
-    height: 15rem;
+    width: 18rem;
+    height: 21rem;
     padding: 0.5rem;
-    left: calc(50% - 7rem);
   }
 }
 

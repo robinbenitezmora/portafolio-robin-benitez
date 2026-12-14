@@ -1,7 +1,7 @@
 import React from 'react'
 import HeaderSocial from './HeaderSocial'
 import Resume from './Resume'
-import ME from '../../assets/robin.jpg'
+import ME from '../../assets/robin-sonrisa.jpg'
 import PORTADA from '../../assets/portada-vapor.svg'
 import './header.css'
 
