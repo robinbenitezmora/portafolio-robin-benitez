@@ -40,7 +40,8 @@ const About = () => {
             Soy Ingeniero Mecánico (UTP), especialista en Gerencia de Proyectos (EAFIT) y Project Management Professional (PMP).
             He dirigido departamentos de mantenimiento y ejecutado proyectos industriales y de energía en el Eje Cafetero.
             Hoy me dedico a la eficiencia energética industrial: vapor, secado y procesos térmicos, y curso el Máster Universitario
-            en Energías Renovables y Eficiencia Energética de la UDIMA. Soy afiliado de ACAIRE.
+            en Energías Renovables y Eficiencia Energética de la UDIMA. Soy afiliado de ACAIRE. Apoyo mis diagnósticos
+            con análisis de datos en Python: consumos, tendencias y estimación de ahorros.
           </p>
           <a href="#contact" className='btn btn-primary'>Hablemos</a>
         </div>

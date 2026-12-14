@@ -13,7 +13,7 @@ const gestion = [
   { title: 'Gerencia de proyectos', detail: 'Estándar PMI: alcance, costo, cronograma y riesgo' },
   { title: 'Evaluación de inversiones', detail: 'Retorno de inversión, CAPEX y OPEX' },
   { title: 'Licitaciones electromecánicas', detail: 'Propuestas, presupuestos e interventoría' },
-  { title: 'Ejecución y control', detail: 'Contratistas, compras técnicas e interventoría' },
+  { title: 'Análisis de datos con Python', detail: 'Consumos, tendencias y modelos de ahorro' },
 ]
 
 const Column = ({ className, title, items }) => (
@@ -42,7 +42,7 @@ const Experience = () => {
       </div>
       <div className='experience__container container'>
         <Column className='experience__frontend' title='Ingeniería y energía' items={energia} />
-        <Column className='experience__backend' title='Gestión de proyectos' items={gestion} />
+        <Column className='experience__backend' title='Gestión y análisis' items={gestion} />
       </div>
     </section>
   )
