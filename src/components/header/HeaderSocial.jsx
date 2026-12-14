@@ -1,14 +1,14 @@
 import React from 'react';
 import { BsLinkedin } from 'react-icons/bs';
 import { FaGithub } from 'react-icons/fa';
-import { FiDribbble } from 'react-icons/fi';
+import { MdOutlineEmail } from 'react-icons/md';
 
-const HeaderSocial = (props) => {
+const HeaderSocial = () => {
   return (
     <div className='header__socials'>
-      <a href='https://www.linkedin.com' target='_blank'><BsLinkedin /></a>
-      <a href='https://www.github.com' target='_blank'><FaGithub /></a>
-      <a href='https://www.dribbble.com' target='_blank'><FiDribbble /></a>
+      <a href='https://www.linkedin.com/in/robin-benitez-mora' target='_blank' rel='noreferrer' aria-label='LinkedIn'><BsLinkedin /></a>
+      <a href='https://github.com/robinbenitezmora' target='_blank' rel='noreferrer' aria-label='GitHub'><FaGithub /></a>
+      <a href='mailto:robinbenitez@yahoo.com' aria-label='Correo'><MdOutlineEmail /></a>
     </div>
   )
 }

@@ -11,42 +11,42 @@ const data = [
   {
     id: 1,
     image: IMG1,
-    title: 'My Budget App',
+    title: 'Control de presupuesto',
     github: 'https://github.com/robinbenitezmora/My-Budget-Manager',
     live: 'https://my-budget-manager-c423.onrender.com'
   },
   {
     id: 2,
     image: IMG2,
-    title: 'Crypto Coins',
+    title: 'Criptomonedas en vivo',
     github: 'https://github.com/robinbenitezmora/crypto-coins',
     live: 'https://gregarious-pasca-272a68.netlify.app/'
   },
   {
     id: 3,
     image: IMG3,
-    title: 'TV Shows',
+    title: 'Buscador de series',
     github: 'https://github.com/robinbenitezmora/TV-Shows',
     live: 'https://gregarious-melba-45d9be.netlify.app/'
   },
   {
     id: 4,
     image: IMG4,
-    title: 'Wheater App',
+    title: 'Clima en tiempo real',
     github: 'https://github.com/robinbenitezmora/capstone3',
     live: 'https://moonlit-queijadas-da638a.netlify.app/'
   },
   {
     id: 5,
     image: IMG5,
-    title: 'Schollar Dresses',
+    title: 'Tienda de uniformes escolares',
     github: 'https://github.com/robinbenitezmora/School-Dress-eCommerce',
     live: 'https://strong-jelly-2ca995.netlify.app/'
   },
   {
     id: 6,
     image: IMG6,
-    title: 'Alura Barbershop',
+    title: 'Barbería Alura',
     github: 'https://github.com/robinbenitezmora/Barbershop',
     live: 'https://dazzling-gelato-a01006.netlify.app'
   }
@@ -56,8 +56,8 @@ const Portfolio = () => {
   return (
     <section id='portfolio'>
       <div className='portfolio__title'>
-        <h5>My Recent Works</h5>
-        <h2>My Portfolio</h2>
+        <h5>Software que he construido</h5>
+        <h2>Herramientas digitales</h2>
       </div>
 
       <div className='container portfolio__container'>
@@ -70,8 +70,8 @@ const Portfolio = () => {
               </div>
               <h3>{title}</h3>
               <div className='portfolio__item-resume'>
-                <a href={github} className='btn'>GitHub</a>
-                <a href={live} className='btn btn-primary' target='_blank'>Live Demo</a>
+                <a href={github} className='btn' target='_blank' rel='noreferrer'>Código</a>
+                <a href={live} className='btn btn-primary' target='_blank' rel='noreferrer'>Ver demo</a>
               </div>
             </article>
           )

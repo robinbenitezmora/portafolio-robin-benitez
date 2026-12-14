@@ -7,7 +7,6 @@ import Contact from './components/contact/Contact';
 import Experience from './components/experience/Experience';
 import Service from './components/service/Service';
 import Portfolio from './components/portfolio/Portfolio';
-import Testimonial from './components/testimonial/Testimonial';
 
 const App = () => {
   return (
@@ -18,7 +17,6 @@ const App = () => {
       <Experience />
       <Service />
       <Portfolio />
-      <Testimonial />
       <Contact />
       <Footer />
     </div>
