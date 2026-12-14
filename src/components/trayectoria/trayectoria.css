@@ -1,0 +1,81 @@
+.trayectoria__title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.trayectoria__container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.trayectoria__item {
+  padding: 1.8rem 2rem;
+  border-radius: 2rem;
+  border: 1px solid transparent;
+  background: var(--color-bg-variant);
+  transition: var(--transition);
+}
+
+.trayectoria__item:hover {
+  border-color: var(--color-primary-variant);
+  background: transparent;
+}
+
+.trayectoria__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.trayectoria__head h3 {
+  font-size: 1.15rem;
+}
+
+.trayectoria__periodo {
+  color: var(--color-primary);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.trayectoria__item h4 {
+  margin: 0.3rem 0 0.9rem;
+  font-weight: 400;
+  color: var(--color-light);
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.trayectoria__item li {
+  position: relative;
+  padding-left: 1.1rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.trayectoria__item li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+
+@media screen and (max-width: 1024px) {
+  .trayectoria__container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .trayectoria__item {
+    padding: 1.4rem;
+  }
+}

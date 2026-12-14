@@ -6,7 +6,7 @@ import About from './components/about/About';
 import Contact from './components/contact/Contact';
 import Experience from './components/experience/Experience';
 import Service from './components/service/Service';
-import Portfolio from './components/portfolio/Portfolio';
+import Trayectoria from './components/trayectoria/Trayectoria';
 
 const App = () => {
   return (
@@ -16,7 +16,7 @@ const App = () => {
       <About />
       <Experience />
       <Service />
-      <Portfolio />
+      <Trayectoria />
       <Contact />
       <Footer />
     </div>
