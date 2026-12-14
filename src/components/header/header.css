@@ -10,11 +10,24 @@ header {
   position: relative;
 }
 
+.header__portada {
+  display: block;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  border-radius: 1.5rem;
+  box-shadow: 0 1.5rem 3rem rgba(0, 0, 0, 0.45);
+}
+
+.header__texto {
+  display: none;
+}
+
 .resume {
   display: flex;
   justify-content: center;
   gap: 1.2rem;
-  margin-top: 2.5rem;
+  margin-top: 1.8rem;
 }
 
 .header__socials {
@@ -81,5 +94,15 @@ header {
   .header__socials,
   .scroll__down {
     display: none;
+  }
+}
+
+/* Portada de vapor: en pantallas pequeñas el texto del dibujo queda ilegible, se muestra el texto normal */
+@media screen and (max-width: 600px) {
+  .header__portada {
+    display: none;
+  }
+  .header__texto {
+    display: block;
   }
 }
